@@ -1,0 +1,14 @@
+website mit TIM-Rechner
+
+Auswahl fahrzeug-art
+angabe gefahreneKM(starteKM, endeKM), ausleihdauer(start, ende)
+
+hinterlegt je fahrzeug-art: inklKM, preis ja zusKM, preis je zeiteinheit
+
+wenn anmeldung:
+ausleihdaten aus feedback-mail extrahieren
+fahrten und fahrzeug protokollieren
+
+me-cfs: https://on.orf.at/video/14318887/report-vom-14042026
+
+stier: https://pixers.at/aufkleber/schwarze-silhouette-eines-starken-wilder-stier-63414265 größe 7*5 cm via design@pixers.at ?
